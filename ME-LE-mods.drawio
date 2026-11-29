@@ -687,7 +687,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="ME-LE2" id="0Pv2Bl0yEQ04nUfqZXhl">
-    <mxGraphModel dx="2530" dy="3498" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1500" math="0" shadow="0">
+    <mxGraphModel dx="857" dy="1166" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1500" math="0" shadow="0">
       <root>
         <mxCell id="nZ9D-nWXpX5lckdYlsCJ-0" />
         <mxCell id="nZ9D-nWXpX5lckdYlsCJ-1" parent="nZ9D-nWXpX5lckdYlsCJ-0" />
@@ -722,6 +722,11 @@
         <UserObject label="Мод-фреймворк&lt;br&gt;(сам ничего не делает)" link="https://www.nexusmods.com/masseffectlegendaryedition/mods/1309" id="nZ9D-nWXpX5lckdYlsCJ-149">
           <mxCell parent="nZ9D-nWXpX5lckdYlsCJ-144" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#666666,#666666);strokeColor=light-dark(#666666,#666666);sketch=1;curveFitting=1;jiggle=2;points=[[0,0.5,0,0,0],[0.5,0,0,0,0],[0.5,1,0,0,0],[1,0.5,0,0,0]];" vertex="1">
             <mxGeometry height="30" width="140" y="150" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Unofficial LE2 Patch" link="https://www.nexusmods.com/masseffectlegendaryedition/mods/8" linkTarget="_blank" id="bxhwfYflFS0KCQWKqU-H-0">
+          <mxCell parent="nZ9D-nWXpX5lckdYlsCJ-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#0050EF,#0050EF);fontColor=default;strokeColor=default;points=[[0,0.5,0,0,0],[0.5,0,0,0,0],[0.5,1,0,0,0],[1,0.5,0,0,0]];sketch=1;curveFitting=1;jiggle=2;shadow=0;glass=0;fillStyle=hatch;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;gradientColor=none;" vertex="1">
+            <mxGeometry height="20" width="120" x="360" y="160" as="geometry" />
           </mxCell>
         </UserObject>
       </root>
